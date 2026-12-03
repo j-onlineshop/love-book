@@ -402,7 +402,7 @@
       ].filter(Boolean).join("\\n");
 
       const whatsappUrl = "https://wa.me/" + LOVE_BOOK_WHATSAPP + "?text=" + encodeURIComponent(message);
-      window.location.href = whatsappUrl
+      window.location.assign(whatsappUrl);
     });
 
   </script>
