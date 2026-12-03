@@ -377,7 +377,7 @@
     const toggle = document.getElementById("menuToggle");
     const links = document.getElementById("navLinks");
     toggle.addEventListener("click", () => links.classList.toggle("open"));
-    links.querySelectorAll("a").forEach(link => link.addEventListener("click", () => links.classList.remove("open")));\n
+    links.querySelectorAll("a").forEach(link => link.addEventListener("click", () => links.classList.remove("open")));
     const LOVE_BOOK_WHATSAPP = "6285659515427";
     document.getElementById("orderForm").addEventListener("submit", function(event) {
       event.preventDefault();
@@ -399,10 +399,10 @@
         "Buku: " + book,
         "Jumlah: " + quantity,
         note ? "Catatan: " + note : ""
-      ].filter(Boolean).join("\\n");
+      ].filter(Boolean).join("\n");
 
       const whatsappUrl = "https://wa.me/" + LOVE_BOOK_WHATSAPP + "?text=" + encodeURIComponent(message);
-      window.location.assign(whatsappUrl);
+      window.location.href = whatsappUrl;
     });
 
   </script>
