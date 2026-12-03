@@ -234,7 +234,7 @@
           </article>
           <article class="book-card">
             <div class="cover-wrap">
-              <img src="images/fantasy-2.jpg" alt="Sampul Dream Notes: Kilau &amp; Gadang di Dunia Imaji"
+              <img src="fantasy-2.jpg" 
                    onerror="this.onerror=null;this.src='images/cover-placeholder.svg';">
             </div>
             <h3>Dream Notes: Kilau &amp; Gadang di Dunia Imaji</h3>
@@ -242,7 +242,7 @@
           </article>
           <article class="book-card">
             <div class="cover-wrap">
-              <img src="images/fantasy-3.jpg" alt="Sampul The Arcanom of Aalisha Aidden Legacy"
+              <img src="fantasy-3.jpg"
                    onerror="this.onerror=null;this.src='images/cover-placeholder.svg';">
             </div>
             <h3>The Arcanom of Aalisha Aidden Legacy</h3>
@@ -250,7 +250,7 @@
           </article>
           <article class="book-card">
             <div class="cover-wrap">
-              <img src="images/fantasy-4.jpg" alt="Sampul Dorm Du"
+              <img src="fantasy-4.jpg" 
                    onerror="this.onerror=null;this.src='images/cover-placeholder.svg';">
             </div>
             <h3>Dorm Du</h3>
@@ -378,8 +378,7 @@
     const links = document.getElementById("navLinks");
     toggle.addEventListener("click", () => links.classList.toggle("open"));
     links.querySelectorAll("a").forEach(link => link.addEventListener("click", () => links.classList.remove("open")));\n
-    // Ganti angka berikut dengan nomor WhatsApp admin Love Book (format 62, tanpa +).
-    const LOVE_BOOK_WHATSAPP = "6281234567890";
+    const LOVE_BOOK_WHATSAPP = "6285659515427";
     document.getElementById("orderForm").addEventListener("submit", function(event) {
       event.preventDefault();
       if (!this.reportValidity()) return;
